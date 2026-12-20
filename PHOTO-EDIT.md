@@ -23,3 +23,10 @@ O hero atual usa `bernardo-hero-hq-*.webp`. O original sem edição ficou em `sr
 A versão com o celular recolorido para preto é `src-assets/bernardo-hero-hq-iphone-preto.png`: máscara traçada à mão
 em torno dos dedos + refinamento por cor nas bordas; só o corpo, a moldura e o módulo da câmera foram escurecidos
 (reflexos preservados pela luminância original); lentes, mão e dedos intactos. Os quatro WebP foram regerados a partir dela.
+
+## Correção dos dedos (2026-12-20)
+
+A máscara do celular preto tinha avançado 2 a 4 px sobre a borda dos dedos (sobretudo a borda de cima do dedo médio e a base
+do indicador), deixando o dedo com contorno "mordido". A máscara foi refeita nessa faixa com GrabCut sobre o original,
+semeado pela máscara antiga, com contorno suavizado e borda de ~1 px; o escurecimento usa o mesmo modelo da edição anterior
+(luminância original × tom frio). O resto do celular ficou idêntico. WebP regerados (qualidade 86) e cache do `srcset` em `?v=3`.
