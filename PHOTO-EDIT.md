@@ -23,3 +23,10 @@ O hero atual usa `bernardo-hero-hq-*.webp`. O original sem edição ficou em `sr
 A versão com o celular recolorido para preto é `src-assets/bernardo-hero-hq-iphone-preto.png`: máscara traçada à mão
 em torno dos dedos + refinamento por cor nas bordas; só o corpo, a moldura e o módulo da câmera foram escurecidos
 (reflexos preservados pela luminância original); lentes, mão e dedos intactos. Os quatro WebP foram regerados a partir dela.
+
+## iPhone preto via ChatGPT (2026-12-20)
+
+O recolor feito à mão deformava a borda dos dedos. O usuário gerou no ChatGPT a versão com iPhone preto
+(`src-assets/bernardo-hero-chatgpt-iphone-preto.webp`, 864×1151, fundo preto). Ela é ampliada para 1600×2133 e usada
+só dentro da silhueta do celular, fora da pele; o resto (rosto, mão, dedos, fundo transparente) vem do original em alta
+(`bernardo-hero-hq-original.png`). Resultado em `bernardo-hero-hq-iphone-preto.png`; WebP em `?v=6`.
