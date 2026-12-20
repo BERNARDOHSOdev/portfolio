@@ -30,3 +30,10 @@ A máscara do celular preto tinha avançado 2 a 4 px sobre a borda dos dedos (so
 do indicador), deixando o dedo com contorno "mordido". A máscara foi refeita nessa faixa com GrabCut sobre o original,
 semeado pela máscara antiga, com contorno suavizado e borda de ~1 px; o escurecimento usa o mesmo modelo da edição anterior
 (luminância original × tom frio). O resto do celular ficou idêntico. WebP regerados (qualidade 86) e cache do `srcset` em `?v=3`.
+
+## Retoque da mão (2026-12-20)
+
+A foto base (ampliada por IA) tinha os dedos médio, anelar e mínimo deformados. Retoque manual em `bernardo-hero-hq-iphone-preto.png`:
+pontas do médio e do anelar menos caídas (liquify leve), mínimo afinado e com a ponta encurtada, "espinho" de pele entre o
+anelar e o mínimo removido, contornos de cima do médio e do anelar refeitos com curva suave, botões da lateral esquerda
+limpos e uma moldura grafite discreta em volta do celular para ele não sumir contra a camisa preta. WebP em `?v=5`.
