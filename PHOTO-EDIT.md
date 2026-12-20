@@ -36,4 +36,6 @@ semeado pela máscara antiga, com contorno suavizado e borda de ~1 px; o escurec
 A foto base (ampliada por IA) tinha os dedos médio, anelar e mínimo deformados. Retoque manual em `bernardo-hero-hq-iphone-preto.png`:
 pontas do médio e do anelar menos caídas (liquify leve), mínimo afinado e com a ponta encurtada, "espinho" de pele entre o
 anelar e o mínimo removido, contornos de cima do médio e do anelar refeitos com curva suave, botões da lateral esquerda
-limpos e uma moldura grafite discreta em volta do celular para ele não sumir contra a camisa preta. WebP em `?v=5`.
+limpos e uma moldura grafite discreta em volta do celular para ele não sumir contra a camisa preta.
+Depois, as pontas do médio e do anelar (que dobravam em "gancho" com vinco e duas bolotas) foram redesenhadas como
+pontas retas e arredondadas, usando a textura do próprio dedo. WebP em `?v=6`.
